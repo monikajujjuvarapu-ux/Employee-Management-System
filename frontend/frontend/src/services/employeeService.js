@@ -1,5 +1,5 @@
-const BASE_URL = "https://employee-management-system-2-tz4y.onrender.com/api/employees";
-
+const BASE_URL =
+  "https://employee-management-system-9m5u.onrender.com/api/employees";
 
 // GET
 export const getEmployees = async () => {
