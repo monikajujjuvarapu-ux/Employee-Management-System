@@ -1,4 +1,5 @@
-const BASE_URL = "http://localhost:5000/api/employees";
+const BASE_URL = "https://employee-management-system-2-tz4y.onrender.com/api/employees";
+
 
 // GET
 export const getEmployees = async () => {
